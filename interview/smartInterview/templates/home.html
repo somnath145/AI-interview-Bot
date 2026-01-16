@@ -1,0 +1,106 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interviewer | Practice Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .card-gradient {
+            background: linear-gradient(145deg, #ffffff, #f3f4f6);
+        }
+        #videoElement {
+            width: 500px;
+            height: 375px;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body class="bg-[#fafafa] text-slate-900">
+
+    <nav class="p-8 max-w-7xl mx-auto">
+        <div class="flex items-center gap-2">
+            <div class="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center">
+                <span class="text-white font-bold text-xl">AI</span>
+            </div>
+            <span class="font-extrabold text-xl tracking-tight">InterviewBot</span>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-8 py-12">
+        <div class="mb-16">
+            <h1 class="text-5xl font-extrabold mb-4 tracking-tight">Choose your <span class="text-indigo-600">Practice Track</span></h1>
+            <p class="text-slate-500 text-lg">Sharpen your skills with AI-driven mock interviews. More tracks coming soon.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            
+            <div class="group relative card-gradient rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070&auto=format&fit=crop" 
+                         alt="Technical Interview" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                
+                <div class="p-8">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="px-3 py-1 bg-indigo-100 text-indigo-700 text-xs font-bold rounded-full uppercase">Software Engineering</span>
+                    </div>
+                    
+                    <h2 class="text-2xl font-bold mb-3">Technical Interview</h2>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        Deep dive into algorithms, data structures, and system design. Practice solving real-world coding challenges with real-time feedback.
+                    </p>
+                    
+                    <a href="/smartInterview/?session=Technical" class="flex items-center justify-center gap-2 w-full bg-slate-900 text-white font-semibold py-4 rounded-2xl hover:bg-indigo-600 transition-colors group-hover:shadow-lg group-hover:shadow-indigo-200">
+                        Start Session
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="group relative card-gradient rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                <div class="h-48 overflow-hidden">
+                    <img src="https://www.monster.co.th/career-advice/wp-content/uploads/2021/10/HR-Interview-Questions-and-Answers-for-Freshers.jpg" 
+                        alt="HR Interview" 
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                
+                <div class="p-8">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="px-3 py-1 bg-purple-100 text-purple-700 text-xs font-bold rounded-full uppercase">Behavioral</span>
+                    </div>
+                    
+                    <h2 class="text-2xl font-bold mb-3">HR Interview</h2>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        Master behavioral questions, culture fit, and soft skills. Practice using the STAR method to showcase your leadership and problem-solving abilities.
+                    </p>
+                    
+                    <a href="/smartInterview/?session=HR" class="flex items-center justify-center gap-2 w-full bg-slate-900 text-white font-semibold py-4 rounded-2xl hover:bg-purple-600 transition-colors group-hover:shadow-lg group-hover:shadow-purple-200">
+                        Start Session
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-2 border-dashed border-slate-200 rounded-[2rem] flex flex-col items-center justify-center p-8 text-slate-400">
+                <div class="w-12 h-12 bg-slate-50 rounded-full flex items-center justify-center mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                    </svg>
+                </div>
+                <p class="font-medium text-sm">New Tracks Coming Soon</p>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
